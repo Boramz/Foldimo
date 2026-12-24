@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Foldimo download</title>
+<meta name="claude:search" content="Download page for Foldimo, a free Windows program that shows folders as a branching map with their files beside it. People see what it does, download the program and read how to open it the first time. Bright folder yellow with large screenshots; a product landing page.">
+<link rel="icon" type="image/png" href="images/icon.png">
+<meta name="description" content="See your folders as a map. Foldimo is a file manager for Windows 10 and 11, free for individuals, with nothing to install.">
+<style>
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--sun:light-dark(#ffd257,#3a2c06);--bg:light-dark(#fff,#17150f);--ink:light-dark(#221a05,#fbf1d6);--soft:light-dark(#5d5236,#c9bd9b);--blue:light-dark(#0f5575,#8fd0ee);--btn:light-dark(#0f4761,#ffd257);--btnink:light-dark(#fff,#221a05);--line:light-dark(#e8dcb8,#453a1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,"Malgun Gothic",sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,76px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;margin-bottom:clamp(24px,4vw,52px)}
+nav b{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:800;margin-right:auto}
+a{color:var(--blue);text-underline-offset:3px}
+nav a,.small a{color:inherit}
+nav a{padding:10px 0}
+h1,h2{font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,52px)}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{font-size:19px;margin:0 0 4px}
+p{margin:0;max-width:62ch}
+.sun{background:var(--sun);padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.top p{font-size:19px;margin-top:16px}
+.btn{display:inline-block;background:var(--btn);color:var(--btnink);font-weight:600;font-size:19px;padding:14px 26px;border-radius:8px;text-decoration:none}
+.ver{font-weight:400;opacity:.8;margin-left:6px}
+.btn:hover{filter:brightness(1.12)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.small{font-size:15px;margin-top:10px}
+img{display:block;width:100%;height:auto}
+nav img{width:40px}
+.shot{border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #0003}
+.sun picture{display:block;margin-top:clamp(28px,4vw,48px);border-radius:10px 10px 0 0;overflow:hidden;box-shadow:0 0 0 1px #0003}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 56px;align-items:center}
+.two p{margin-top:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin-top:32px}
+.list p{color:var(--soft)}
+ol{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;counter-reset:n}
+li{border-top:3px solid var(--ink);padding-top:14px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+details p{margin-top:8px;color:var(--soft)}
+.qa{margin-top:24px;max-width:820px}
+code{overflow-wrap:anywhere}
+.log{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:8px 56px;margin-top:28px}
+.log ul{margin:0;padding-left:20px}
+.log li{border:0;padding:0 0 4px;max-width:62ch}
+.rule{border-top:1px solid var(--line)}
+footer p+p{margin-top:8px}
+@media(max-width:480px){nav{column-gap:14px;font-size:16px}nav b{width:100%}}
+@media(max-width:760px){.top,.two,.pair,.list,ol,.log{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band sun"><div class="in">
+<nav><b><img src="images/icon.png" width="256" height="256" alt="">Foldimo</b><a href="#features">What it does</a><a href="#start">First start</a><a href="#help">Help</a><a href="#versions">Version log</a><a href="#license">License</a></nav>
+<div class="top">
+<div><h1>See your folders as a map</h1>
+<p>Open a folder and its subfolders branch out beside it. You always see where you are, and what is around it.</p></div>
+<div><a class="btn" href="https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe">Download for Windows <span class="ver"><!--v-->0.1.1<!--/--></span></a>
+<p class="small"><a href="#versions">What is new</a>. Free for individuals, about <!--mb-->23<!--/--> MB, nothing to install. For 64-bit Windows 10 and 11.</p></div>
+</div>
+<picture><source media="(max-width:600px)" srcset="images/map-small.png" width="840" height="850"><img src="images/foldimo.png" width="2640" height="1130" alt="Foldimo: a folder map on the left with two open branches, and the files of the folder Harbor Bakery on the right, in tabs by type"></picture>
+</div></header>
+<main>
+<section class="band" id="features"><div class="in">
+<div class="two"><div><h2>Four folders side by side</h2><p>Hold Ctrl and click to open up to four folders at once. The numbers on the map show which is which. Drag files from one to another, or onto any folder on the map.</p></div>
+<img class="shot" src="images/four-folders.png" width="2640" height="1480" alt="Foldimo with four folders open on the right, numbered 1 to 4 on the map" loading="lazy"></div>
+<div class="list" style="margin-top:clamp(36px,5vw,64px)">
+<div><h3>Files in tabs by type</h3><p>The five most common types in a folder get a tab each. The rest is in Others.</p></div>
+<div><h3>Search that shows the place</h3><p>Find a file by name on your drives, and the map opens down to it.</p></div>
+<div><h3>Nothing is replaced</h3><p>If a name is taken, the new file becomes “name (2)”. Your old one stays as it is.</p></div>
+<div><h3>Undo</h3><p>Ctrl+Z takes back moving, copying, renaming and deleting until you close Foldimo.</p></div>
+<div><h3>Works with File Explorer</h3><p>Copy, paste and drag between the two. Deleted items go to the Recycle Bin.</p></div>
+<div><h3>Stays on your computer</h3><p>Foldimo has no account and sends nothing over the internet.</p></div>
+</div></div></section>
+<section class="band rule" id="colors"><div class="in">
+<h2>Light or dark, in your colors</h2>
+<p style="margin-top:16px">Click the gear at the top left. Choose Light or Dark, and one of 11 soft colors each for the map and for the file list.</p>
+<div class="pair"><img class="shot" src="images/light-colors.png" width="1720" height="760" alt="Foldimo in light mode with a pink map and a sky blue file list" loading="lazy">
+<img class="shot" src="images/dark-colors.png" width="1720" height="760" alt="Foldimo in dark mode with a lavender map and a mint file list" loading="lazy"></div>
+</div></section>
+<section class="band rule" id="start"><div class="in">
+<h2>The first start</h2>
+<ol><li><h3>Save the file</h3><p>Put Foldimo.exe anywhere you like, such as the desktop.</p></li>
+<li><h3>Double-click it</h3><p>Windows may say “Windows protected your PC”, because Foldimo is new and has no paid signature yet.</p></li>
+<li><h3>Choose “More info”, then “Run anyway”</h3><p>Do this only if you downloaded Foldimo from this page.</p></li></ol>
+<p style="margin-top:28px">To remove Foldimo, delete the file. Its settings are in the folder <code>%LocalAppData%\Foldimo</code>, which you can delete too.</p>
+</div></section>
+<section class="band rule" id="help"><div class="in">
+<h2>Help</h2>
+<div class="qa">
+<details><summary>Windows does not want to start Foldimo. Is it safe?</summary><p>Windows warns about every new program without a paid signature. Choose “More info”, then “Run anyway”. To make sure that your file is the original, compare its fingerprint, as described in the next answer.</p></details>
+<details><summary>How do I check that my download was not altered?</summary><p>Open PowerShell in the folder with the file and run <code>Get-FileHash Foldimo.exe</code>. For version <!--v-->0.1.1<!--/--> it shows this fingerprint (SHA-256):</p><p><code>fce36f5d1ca8813e544f355b9fe3054881a84eb1d69576ab0dc245dad2d03fe6</code></p></details>
+<details><summary>How do I update?</summary><p>Download the new file, close Foldimo, and replace the old file. Your tabs, bookmarks and settings stay.</p></details>
+<details><summary>How do I change the colors, or get the first ones back?</summary><p>Click the gear at the top left and choose. “Back to default” in the same place brings back the first look.</p></details>
+<details><summary>I deleted or moved something by mistake</summary><p>Press Ctrl+Z before you close Foldimo. Deleted items are also in the Recycle Bin.</p></details>
+<details><summary>Why can I not rename or delete a folder with a lock?</summary><p>Folders such as Desktop, Documents and whole drives are protected, because Windows and other programs need them. What is inside them is free.</p></details>
+<details><summary>Foldimo closed by itself</summary><p>Please <a href="https://github.com/Boramz/Foldimo/issues/new">report it</a> with your version, which is at the top right of Foldimo, and what you did just before. If there is a file <code>%LocalAppData%\Foldimo\errors.log</code>, its last lines help a lot. It can contain names of your folders, so read it before you share it.</p></details>
+<details><summary>I have a problem, a question or an idea</summary><p>Write it on <a href="https://github.com/Boramz/Foldimo/issues">GitHub Issues</a>. You need a free GitHub account, and everyone can read what you write.</p></details>
+</div></div></section>
+<section class="band rule" id="privacy"><div class="in">
+<h2>Privacy</h2>
+<p style="margin-top:16px">Foldimo has no account, no ads and no tracking. It does not use the internet, so nothing about you or your files leaves your computer.</p>
+<p style="margin-top:10px">It keeps its settings, bookmarks, last tabs, a list of file names for the search, and a log of moved files in <code>%LocalAppData%\Foldimo</code> on your computer. Delete that folder and they are gone.</p>
+<p style="margin-top:10px">This page and the download are on GitHub, which handles visits under its own <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. The page itself sets no cookies.</p>
+</div></section>
+<section class="band rule" id="versions"><div class="in">
+<h2>Version log</h2>
+<p style="margin-top:16px">Your version is at the top right of Foldimo. To update, close Foldimo and replace the file with the new one. Your settings stay.</p>
+<div class="log"><div><h3>0.1.1</h3></div>
+<ul><li>Dark mode, and your own colors for the map and the file list, behind the gear. They replace the colors of the icon.</li><li>An error while you resize the window no longer closes Foldimo.</li><li>No separate title bar: the window buttons are in the line with the tabs.</li><li>The version is always in view, at the top right.</li><li>If Foldimo has to close because of an error, it writes down why.</li></ul></div>
+<div class="log"><div><h3>0.1.0</h3></div>
+<ul><li>First version for everyone.</li>
+<li>Folder map, and up to four folders side by side.</li>
+<li>Files in tabs by type.</li>
+<li>Search, bookmarks, undo, and copying to and from File Explorer.</li>
+<li>Icon with colors that you can change.</li></ul></div>
+</div></section>
+</main>
+<footer class="band sun" id="license" style="padding-bottom:clamp(36px,5vw,76px)"><div class="in">
+<h2 style="margin-bottom:16px">Free for individuals</h2>
+<p>You may use Foldimo free of charge at home and for your own work. Companies and other organizations need permission before rolling it out to their staff. <a href="https://github.com/Boramz/Foldimo/issues">Ask on GitHub</a>.</p>
+<p>Please share the link to this page instead of the file. Copying, changing or reselling Foldimo is not allowed.</p>
+<p><a href="LICENSE.txt">License</a> · <a href="THIRD-PARTY-NOTICES.txt">Software by others in Foldimo</a></p>
+<p class="small">© 2026 Boramz. All rights reserved. The folders in the pictures are examples.</p>
+</div></footer>
+</body>
+</html>

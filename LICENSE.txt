@@ -1,0 +1,49 @@
+FOLDIMO LICENSE
+Version 1.0, 24 December 2026
+
+Copyright (c) 2026 Boramz. All rights reserved.
+
+"Foldimo" means the Foldimo program, its code, design, artwork, texts and web page. "Owner" means the copyright
+holder named above. By using Foldimo you accept these terms. If you do not accept them, do not use it.
+
+1. What you may do
+   Foldimo is free of charge for individuals. As an individual you may download Foldimo from the Owner's official page
+   and use it yourself, for private purposes and for your own work, on the computers that you use.
+
+2. What you may not do without the Owner's written permission
+   a. Copy Foldimo to others, or offer it for download anywhere else. Please share the link to the official page.
+   b. Sell, rent or sublicense Foldimo, or include it in another product.
+   c. Change Foldimo, or make another program from its code, design, artwork or texts.
+   d. Decompile, disassemble or otherwise try to obtain its source code.
+   e. Roll out Foldimo in a company or other organization. This means that the organization installs it for its staff
+      or members, provides it to them, or tells them to use it. A person who chooses Foldimo for their own work, as
+      described in section 1, does not need permission.
+   f. Remove or change its copyright notices, or use the name "Foldimo" or its artwork for another product.
+   These limits do not apply where the law gives you a right that a license cannot take away.
+
+3. Ownership
+   Foldimo is licensed, not sold. The Owner keeps all rights that are not expressly given here.
+
+4. Parts made by others
+   Foldimo contains software by others under their own licenses, listed in THIRD-PARTY-NOTICES.txt. Those licenses,
+   not this one, apply to those parts.
+
+5. Your files
+   Your files stay yours. Foldimo works on your computer and changes real files when you tell it to. Keep backups of
+   everything that matters to you.
+
+6. No warranty
+   Foldimo is provided "as is", without any warranty, express or implied, including that it is free of errors or fit
+   for a particular purpose.
+
+7. Liability
+   As far as the law allows, the Owner is not liable for any damage from using Foldimo or being unable to use it,
+   including lost files, lost profit or interrupted work. Liability that the law does not allow to be excluded, such
+   as for intent or gross negligence, stays unaffected.
+
+8. Later versions and end of the license
+   Later versions may come with different terms, including paid features. This license ends if you break it; you must
+   then stop using Foldimo and delete your copies.
+
+9. Law
+   The law of the Republic of Korea applies. Mandatory consumer rights of the country you live in stay unaffected.

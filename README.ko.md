@@ -1,0 +1,65 @@
+<div align="center">
+
+<img src="images/icon.png" width="96" height="96" alt="">
+
+# Foldimo
+
+**폴더를 지도처럼 한눈에**
+
+[English](README.md) | **한국어**
+
+[<img src="badges/version-ko.svg?v=0.1.1" alt="버전 0.1.1">](#버전-기록)
+<img src="badges/windows.svg?v=0.1.1" alt="Windows 10, 11용">
+<img src="badges/size-ko.svg?v=0.1.1" alt="파일 크기">
+[<img src="badges/license-ko.svg?v=0.1.1" alt="라이선스: 개인 무료">](LICENSE.txt)
+
+[<img src="badges/download-ko.svg?v=0.1.1" alt="다운로드 Foldimo.exe 0.1.1">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web-ko.svg?v=0.1.1" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem-ko.svg?v=0.1.1" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
+
+![왼쪽에는 폴더 지도, 오른쪽에는 한 폴더의 파일이 보이는 Foldimo](images/foldimo.png)
+
+</div>
+
+## 시작하기
+
+1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.1<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
+2. 새 프로그램이라 "Windows의 PC 보호" 창이 뜰 수 있습니다. "추가 정보"를 누른 다음 "실행"을 누르세요.
+
+64비트 Windows 10 또는 11이 필요합니다. 프로그램 화면은 아직 영어입니다.
+
+<details><summary>내려받은 파일이 원본인지 확인하기</summary>
+
+파일이 있는 폴더에서 PowerShell을 열고 `Get-FileHash Foldimo.exe`를 실행하세요. <!--v-->0.1.1<!--/--> 버전은 다음과 같이 나옵니다.
+
+    fce36f5d1ca8813e544f355b9fe3054881a84eb1d69576ab0dc245dad2d03fe6
+
+</details>
+
+## 할 수 있는 일
+
+- **폴더 지도:** 폴더를 열면 하위 폴더가 옆으로 뻗어 나갑니다.
+- **폴더 네 개까지** 나란히 볼 수 있습니다. 파일을 서로 끌어 옮기거나 지도 위로 끌어다 놓으세요.
+- **종류별 파일 탭,** 이름 검색, 북마크, 실행 취소가 있습니다.
+- **라이트·다크 모드,** 지도와 파일 목록의 색을 따로 고를 수 있습니다.
+- **덮어쓰지 않습니다:** 같은 이름이 있으면 새 파일은 "이름 (2)"가 됩니다.
+- **개인정보:** 계정이 없고, 인터넷으로 아무것도 보내지 않습니다.
+
+| ![분홍색 지도와 하늘색 파일 목록의 라이트 모드](images/light-colors.png) | ![라벤더색 지도와 민트색 파일 목록의 다크 모드](images/dark-colors.png) |
+|---|---|
+
+## 버전 기록
+
+**0.1.1**
+- 다크 모드를 추가했고, 톱니바퀴에서 지도와 파일 목록의 색을 고를 수 있습니다. 아이콘 색 바꾸기는 이것으로 대체했습니다.
+- 창 크기를 바꾸는 중에 오류가 나도 Foldimo가 꺼지지 않습니다.
+- 제목 표시줄을 없애고 창 버튼을 탭 줄로 옮겼습니다.
+- 버전이 오른쪽 위에 항상 보입니다.
+- 오류로 종료되면 그 이유를 기록합니다.
+
+**0.1.0**
+- 처음 공개한 버전입니다.
+
+## 라이선스
+
+Foldimo는 오픈 소스가 아닙니다. 개인은 자신의 업무용을 포함해 무료로 쓸 수 있습니다. 회사나 단체가 직원에게 배포하려면 먼저 허가가 필요하니 [Issues](https://github.com/Boramz/Foldimo/issues)에 문의해 주세요. 복제, 수정, 재판매는 허용되지 않습니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)(영어)를, 다른 곳에서 만든 구성 요소는 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)를 보세요.
