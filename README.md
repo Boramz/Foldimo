@@ -13,6 +13,9 @@
 <img src="badges/size.svg?v=0.1.1" alt="File size">
 [<img src="badges/license.svg?v=0.1.1" alt="License: free for individuals">](LICENSE.txt)
 
+[<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=Stars&labelColor=555&color=ffd257" alt="GitHub stars">](https://github.com/Boramz/Foldimo/stargazers)
+<img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=Visits&labelColor=555&color=156082" alt="Visits to this page">
+
 [<img src="badges/download.svg?v=0.1.1" alt="Download Foldimo.exe 0.1.1">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web.svg?v=0.1.1" alt="Open the web page">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem.svg?v=0.1.1" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
@@ -44,6 +47,8 @@ Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. 
 - **Light or dark,** with your own colors for the map and the file list.
 - **Nothing is replaced:** if a name is taken, the new file becomes "name (2)".
 - **Private:** no account, and nothing is sent over the internet.
+
+Do you like Foldimo? A star at the top of this page helps others find it.
 
 | ![Light mode with a pink map and a sky blue file list](images/light-colors.png) | ![Dark mode with a lavender map and a mint file list](images/dark-colors.png) |
 |---|---|

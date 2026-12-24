@@ -13,6 +13,9 @@
 <img src="badges/size-ko.svg?v=0.1.1" alt="파일 크기">
 [<img src="badges/license-ko.svg?v=0.1.1" alt="라이선스: 개인 무료">](LICENSE.txt)
 
+[<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=%EB%B3%84&labelColor=555&color=ffd257" alt="GitHub 별 수">](https://github.com/Boramz/Foldimo/stargazers)
+<img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=%EB%B0%A9%EB%AC%B8&labelColor=555&color=156082" alt="이 페이지 방문 수">
+
 [<img src="badges/download-ko.svg?v=0.1.1" alt="다운로드 Foldimo.exe 0.1.1">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web-ko.svg?v=0.1.1" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem-ko.svg?v=0.1.1" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
@@ -44,6 +47,8 @@
 - **라이트·다크 모드,** 지도와 파일 목록의 색을 따로 고를 수 있습니다.
 - **덮어쓰지 않습니다:** 같은 이름이 있으면 새 파일은 "이름 (2)"가 됩니다.
 - **개인정보:** 계정이 없고, 인터넷으로 아무것도 보내지 않습니다.
+
+Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시면 다른 사람이 찾는 데 도움이 됩니다.
 
 | ![분홍색 지도와 하늘색 파일 목록의 라이트 모드](images/light-colors.png) | ![라벤더색 지도와 민트색 파일 목록의 다크 모드](images/dark-colors.png) |
 |---|---|
