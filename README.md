@@ -8,17 +8,17 @@
 
 **English** | [한국어](README.ko.md)
 
-[<img src="badges/version.svg?v=0.1.1" alt="Version 0.1.1">](#version-log)
-<img src="badges/windows.svg?v=0.1.1" alt="For Windows 10 and 11">
-<img src="badges/size.svg?v=0.1.1" alt="File size">
-[<img src="badges/license.svg?v=0.1.1" alt="License: free for individuals">](LICENSE.txt)
+[<img src="badges/version.svg?v=0.1.2" alt="Version 0.1.2">](#version-log)
+<img src="badges/windows.svg?v=0.1.2" alt="For Windows 10 and 11">
+<img src="badges/size.svg?v=0.1.2" alt="File size">
+[<img src="badges/license.svg?v=0.1.2" alt="License: free for individuals">](LICENSE.txt)
 
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=Stars&labelColor=555&color=ffd257" alt="GitHub stars">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=Visits&labelColor=555&color=156082" alt="Visits to this page">
 
-[<img src="badges/download.svg?v=0.1.1" alt="Download Foldimo.exe 0.1.1">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
-[<img src="badges/web.svg?v=0.1.1" alt="Open the web page">](https://boramz.github.io/Foldimo/)
-[<img src="badges/problem.svg?v=0.1.1" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/download.svg?v=0.1.2" alt="Download Foldimo.exe 0.1.2">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web.svg?v=0.1.2" alt="Open the web page">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem.svg?v=0.1.2" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
 
 ![Foldimo with a folder map on the left and the files of one folder on the right](images/foldimo.png)
 
@@ -26,16 +26,16 @@
 
 ## Start
 
-1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.1<!--/-->) and double-click it. There is nothing to install.
+1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.2<!--/-->) and double-click it. There is nothing to install.
 2. Windows may say "Windows protected your PC", because Foldimo is new. Choose "More info", then "Run anyway".
 
 It needs 64-bit Windows 10 or 11.
 
 <details><summary>Check that your download was not altered</summary>
 
-Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.1<!--/--> it shows:
+Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.2<!--/--> it shows:
 
-    fce36f5d1ca8813e544f355b9fe3054881a84eb1d69576ab0dc245dad2d03fe6
+    5dd5ddc75ad9962df3e3d8b00a629868ae843b92332233e4fbb50a0e4da48332
 
 </details>
 
@@ -45,6 +45,7 @@ Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. 
 - **Up to four folders** side by side. Drag files between them, or onto the map.
 - **Files in tabs by type,** search by name, bookmarks and undo.
 - **Light or dark,** with your own colors for the map and the file list.
+- **Jungle or castle:** pixel art around the edges, and a small dragon that walks along the bottom. Turn each on or off.
 - **Nothing is replaced:** if a name is taken, the new file becomes "name (2)".
 - **Private:** no account, and nothing is sent over the internet.
 
@@ -52,8 +53,16 @@ Do you like Foldimo? A star at the top of this page helps others find it.
 
 | ![Light mode with a pink map and a sky blue file list](images/light-colors.png) | ![Dark mode with a lavender map and a mint file list](images/dark-colors.png) |
 |---|---|
+| ![A jungle around the edges, with a toucan and a purple baby dragon](images/jungle.png) | ![A castle under a light sky, with a knight and a treasure chest](images/castle.png) |
 
 ## Version log
+
+**0.1.2**
+- Two pixel art backgrounds, Jungle and Castle, for light and dark mode. They stay around the edges, at every window size.
+- A purple baby dragon that walks, rests and breathes fire.
+- The settings have three tabs: Theme and color, Background, Character.
+- Safer: Foldimo no longer loads unknown program files that lie beside it, for example in Downloads. Please update for this.
+- File names with hidden signs, which can make a program look like a picture, are shown as they are.
 
 **0.1.1**
 - Dark mode, and your own colors for the map and the file list, behind the gear. They replace the colors of the icon.

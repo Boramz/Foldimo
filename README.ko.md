@@ -8,17 +8,17 @@
 
 [English](README.md) | **한국어**
 
-[<img src="badges/version-ko.svg?v=0.1.1" alt="버전 0.1.1">](#버전-기록)
-<img src="badges/windows.svg?v=0.1.1" alt="Windows 10, 11용">
-<img src="badges/size-ko.svg?v=0.1.1" alt="파일 크기">
-[<img src="badges/license-ko.svg?v=0.1.1" alt="라이선스: 개인 무료">](LICENSE.txt)
+[<img src="badges/version-ko.svg?v=0.1.2" alt="버전 0.1.2">](#버전-기록)
+<img src="badges/windows.svg?v=0.1.2" alt="Windows 10, 11용">
+<img src="badges/size-ko.svg?v=0.1.2" alt="파일 크기">
+[<img src="badges/license-ko.svg?v=0.1.2" alt="라이선스: 개인 무료">](LICENSE.txt)
 
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=%EB%B3%84&labelColor=555&color=ffd257" alt="GitHub 별 수">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=%EB%B0%A9%EB%AC%B8&labelColor=555&color=156082" alt="이 페이지 방문 수">
 
-[<img src="badges/download-ko.svg?v=0.1.1" alt="다운로드 Foldimo.exe 0.1.1">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
-[<img src="badges/web-ko.svg?v=0.1.1" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
-[<img src="badges/problem-ko.svg?v=0.1.1" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/download-ko.svg?v=0.1.2" alt="다운로드 Foldimo.exe 0.1.2">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web-ko.svg?v=0.1.2" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem-ko.svg?v=0.1.2" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
 
 ![왼쪽에는 폴더 지도, 오른쪽에는 한 폴더의 파일이 보이는 Foldimo](images/foldimo.png)
 
@@ -26,16 +26,16 @@
 
 ## 시작하기
 
-1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.1<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
+1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.2<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
 2. 새 프로그램이라 "Windows의 PC 보호" 창이 뜰 수 있습니다. "추가 정보"를 누른 다음 "실행"을 누르세요.
 
 64비트 Windows 10 또는 11이 필요합니다. 프로그램 화면은 아직 영어입니다.
 
 <details><summary>내려받은 파일이 원본인지 확인하기</summary>
 
-파일이 있는 폴더에서 PowerShell을 열고 `Get-FileHash Foldimo.exe`를 실행하세요. <!--v-->0.1.1<!--/--> 버전은 다음과 같이 나옵니다.
+파일이 있는 폴더에서 PowerShell을 열고 `Get-FileHash Foldimo.exe`를 실행하세요. <!--v-->0.1.2<!--/--> 버전은 다음과 같이 나옵니다.
 
-    fce36f5d1ca8813e544f355b9fe3054881a84eb1d69576ab0dc245dad2d03fe6
+    5dd5ddc75ad9962df3e3d8b00a629868ae843b92332233e4fbb50a0e4da48332
 
 </details>
 
@@ -45,6 +45,7 @@
 - **폴더 네 개까지** 나란히 볼 수 있습니다. 파일을 서로 끌어 옮기거나 지도 위로 끌어다 놓으세요.
 - **종류별 파일 탭,** 이름 검색, 북마크, 실행 취소가 있습니다.
 - **라이트·다크 모드,** 지도와 파일 목록의 색을 따로 고를 수 있습니다.
+- **정글이나 성:** 가장자리를 두르는 픽셀 아트 배경과 아래쪽을 걸어 다니는 작은 용이 있습니다. 각각 켜고 끌 수 있습니다.
 - **덮어쓰지 않습니다:** 같은 이름이 있으면 새 파일은 "이름 (2)"가 됩니다.
 - **개인정보:** 계정이 없고, 인터넷으로 아무것도 보내지 않습니다.
 
@@ -52,8 +53,16 @@ Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시
 
 | ![분홍색 지도와 하늘색 파일 목록의 라이트 모드](images/light-colors.png) | ![라벤더색 지도와 민트색 파일 목록의 다크 모드](images/dark-colors.png) |
 |---|---|
+| ![가장자리를 두른 정글과 큰부리새, 보라색 아기 용](images/jungle.png) | ![밝은 하늘 아래의 성과 기사, 보물 상자](images/castle.png) |
 
 ## 버전 기록
+
+**0.1.2**
+- 픽셀 아트 배경 두 가지(정글, 성)를 추가했습니다. 라이트·다크 모드 모두 되고, 창 크기와 상관없이 가장자리에만 보입니다.
+- 걷고, 쉬고, 불을 뿜는 보라색 아기 용을 추가했습니다.
+- 설정이 테마와 색, 배경, 캐릭터의 세 탭으로 나뉘었습니다.
+- 더 안전해졌습니다. 다운로드 폴더처럼 Foldimo 옆에 있는 알 수 없는 프로그램 파일을 더 이상 불러오지 않습니다. 꼭 업데이트해 주세요.
+- 프로그램을 사진처럼 보이게 하는 숨은 문자가 파일 이름에 있으면 그대로 드러내 보여 줍니다.
 
 **0.1.1**
 - 다크 모드를 추가했고, 톱니바퀴에서 지도와 파일 목록의 색을 고를 수 있습니다. 아이콘 색 바꾸기는 이것으로 대체했습니다.
