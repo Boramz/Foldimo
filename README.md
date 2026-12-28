@@ -19,6 +19,7 @@
 [<img src="badges/download.svg?v=0.1.3" alt="Download Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web.svg?v=0.1.3" alt="Open the web page">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem.svg?v=0.1.3" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/coffee.svg?v=0.1.3" alt="Buy me a coffee">](https://buymeacoffee.com/Boramz)
 
 ![Foldimo with a folder map on the left and the files of one folder on the right](images/foldimo.png)
 
@@ -50,7 +51,7 @@ Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. 
 - **Nothing is replaced:** if a name is taken, the new file becomes "name (2)".
 - **Private:** no account, and nothing is sent over the internet.
 
-Do you like Foldimo? A star at the top of this page helps others find it.
+Do you like Foldimo? A star at the top of this page helps others find it, and you can [buy me a coffee](https://buymeacoffee.com/Boramz) if you want to say thanks. Foldimo stays the same for everyone, with or without a donation.
 
 | ![Light mode with a pink map and a sky blue file list](images/light-colors.png) | ![Dark mode with a lavender map and a mint file list](images/dark-colors.png) |
 |---|---|

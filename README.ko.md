@@ -19,6 +19,7 @@
 [<img src="badges/download-ko.svg?v=0.1.3" alt="다운로드 Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web-ko.svg?v=0.1.3" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem-ko.svg?v=0.1.3" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/coffee-ko.svg?v=0.1.3" alt="커피 한 잔 후원하기">](https://buymeacoffee.com/Boramz)
 
 ![왼쪽에는 폴더 지도, 오른쪽에는 한 폴더의 파일이 보이는 Foldimo](images/foldimo.png)
 
@@ -50,7 +51,7 @@
 - **덮어쓰지 않습니다:** 같은 이름이 있으면 새 파일은 "이름 (2)"가 됩니다.
 - **개인정보:** 계정이 없고, 인터넷으로 아무것도 보내지 않습니다.
 
-Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시면 다른 사람이 찾는 데 도움이 됩니다.
+Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시면 다른 사람이 찾는 데 도움이 됩니다. 고마움을 전하고 싶다면 [커피 한 잔을 후원](https://buymeacoffee.com/Boramz)해 주세요. 후원 여부와 상관없이 Foldimo의 기능은 모두에게 똑같습니다.
 
 | ![분홍색 지도와 하늘색 파일 목록의 라이트 모드](images/light-colors.png) | ![라벤더색 지도와 민트색 파일 목록의 다크 모드](images/dark-colors.png) |
 |---|---|
