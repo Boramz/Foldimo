@@ -8,17 +8,17 @@
 
 **English** | [한국어](README.ko.md)
 
-[<img src="badges/version.svg?v=0.1.2" alt="Version 0.1.2">](#version-log)
-<img src="badges/windows.svg?v=0.1.2" alt="For Windows 10 and 11">
-<img src="badges/size.svg?v=0.1.2" alt="File size">
-[<img src="badges/license.svg?v=0.1.2" alt="License: free for individuals">](LICENSE.txt)
+[<img src="badges/version.svg?v=0.1.3" alt="Version 0.1.3">](#version-log)
+<img src="badges/windows.svg?v=0.1.3" alt="For Windows 10 and 11">
+<img src="badges/size.svg?v=0.1.3" alt="File size">
+[<img src="badges/license.svg?v=0.1.3" alt="License: free for individuals">](LICENSE.txt)
 
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=Stars&labelColor=555&color=ffd257" alt="GitHub stars">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=Visits&labelColor=555&color=156082" alt="Visits to this page">
 
-[<img src="badges/download.svg?v=0.1.2" alt="Download Foldimo.exe 0.1.2">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
-[<img src="badges/web.svg?v=0.1.2" alt="Open the web page">](https://boramz.github.io/Foldimo/)
-[<img src="badges/problem.svg?v=0.1.2" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/download.svg?v=0.1.3" alt="Download Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web.svg?v=0.1.3" alt="Open the web page">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem.svg?v=0.1.3" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
 
 ![Foldimo with a folder map on the left and the files of one folder on the right](images/foldimo.png)
 
@@ -26,16 +26,16 @@
 
 ## Start
 
-1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.2<!--/-->) and double-click it. There is nothing to install.
+1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.3<!--/-->) and double-click it. There is nothing to install.
 2. Windows may say "Windows protected your PC", because Foldimo is new. Choose "More info", then "Run anyway".
 
 It needs 64-bit Windows 10 or 11.
 
 <details><summary>Check that your download was not altered</summary>
 
-Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.2<!--/--> it shows:
+Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.3<!--/--> it shows:
 
-    5dd5ddc75ad9962df3e3d8b00a629868ae843b92332233e4fbb50a0e4da48332
+    8767da6b1f88330b4256286611d3747ef8a185b4ddec8e8888f6a4ddccf9a9f4
 
 </details>
 
@@ -43,7 +43,7 @@ Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. 
 
 - **Folder map:** open a folder and its subfolders branch out beside it.
 - **Up to four folders** side by side. Drag files between them, or onto the map.
-- **Files in tabs by type,** search by name, bookmarks and undo.
+- **Files in tabs by type,** or all in one list, search by name, bookmarks and undo.
 - **Light or dark,** with your own colors for the map and the file list.
 - **Jungle or castle:** pixel art around the edges, and a small dragon that walks along the bottom. Turn each on or off.
 - **Nothing is replaced:** if a name is taken, the new file becomes "name (2)".
@@ -56,6 +56,10 @@ Do you like Foldimo? A star at the top of this page helps others find it.
 | ![A jungle around the edges, with a toucan and a purple baby dragon](images/jungle.png) | ![A castle under a light sky, with a knight and a treasure chest](images/castle.png) |
 
 ## Version log
+
+**0.1.3**
+- A new All tab shows the folders and all files in one list, so you can see and select different types together.
+- With a background on, folders and names have no boxes around them any more. The art fades softly around them instead.
 
 **0.1.2**
 - Two pixel art backgrounds, Jungle and Castle, for light and dark mode. They stay around the edges, at every window size.
