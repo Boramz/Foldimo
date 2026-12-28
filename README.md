@@ -35,7 +35,7 @@ It needs 64-bit Windows 10 or 11.
 
 Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.3<!--/--> it shows:
 
-    4985693f71114d49f343aea478e966606080595a37d614e480f15441cdaa598f
+    881ddfc66381bed34bca5146c68e10e71ed547f2baf056870882a5a77b2e1c22
 
 </details>
 
@@ -59,12 +59,14 @@ Do you like Foldimo? A star at the top of this page helps others find it.
 ## Version log
 
 **0.1.3**
+- Choose what happens to the names of the other folders when you open one: Hidden, Full or Cut, with the button Folder name. Cut keeps the beginning and the last word of a long name.
+- A clearer top bar: what you can press is grey, and settings show their value between two buttons.
 - Select several folders on the map with Ctrl or Shift and click, then drag one of them to move them all.
 - Folders open side by side with Alt and click, or from the right-click menu. Before, it was Ctrl and click.
 - A new All tab shows the folders and all files in one list, so you can see and select different types together.
 - With a background on, folders and names have no boxes around them any more. The art fades softly around them instead.
 - The file list no longer jumps back to a folder that you have just left.
-- Does Ctrl and click not select folders in your 0.1.3? Then download it once more: you have an early copy.
+- Is there no Folder name button at the top of your 0.1.3? Then download it once more: you have an early copy.
 
 **0.1.2**
 - Two pixel art backgrounds, Jungle and Castle, for light and dark mode. They stay around the edges, at every window size.
