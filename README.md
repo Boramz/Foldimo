@@ -36,7 +36,7 @@ It needs 64-bit Windows 10 or 11.
 
 Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.3<!--/--> it shows:
 
-    881ddfc66381bed34bca5146c68e10e71ed547f2baf056870882a5a77b2e1c22
+    541b5a88244190a710092abc64ca77585871b2ba94c7bb824dbde78321f5d380
 
 </details>
 
@@ -45,7 +45,8 @@ Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. 
 - **Folder map:** open a folder and its subfolders branch out beside it.
 - **Up to four folders** side by side, with Alt and click. Drag files between them, or onto the map.
 - **Several folders at once:** select them on the map with Ctrl or Shift, and drag them to their new place.
-- **Files in tabs by type,** or all in one list, search by name, bookmarks and undo.
+- **Files in tabs by type,** or all in one list, bookmarks and undo.
+- **Search by name,** and drag what you find to where it belongs.
 - **Light or dark,** with your own colors for the map and the file list.
 - **Jungle or castle:** pixel art around the edges, and a small dragon that walks along the bottom. Turn each on or off.
 - **Nothing is replaced:** if a name is taken, the new file becomes "name (2)".
@@ -60,6 +61,9 @@ Do you like Foldimo? A star at the top of this page helps others find it, and yo
 ## Version log
 
 **0.1.3**
+- Use search results directly: drag one onto the map, a file list or a bookmark to move or copy it there, or out to another program to copy it. The search window steps aside while you drag.
+- Right-click a search result, or use Ctrl+C, Ctrl+X, F2 and Delete on it.
+- While you drag anything, rest on a closed folder to open it, on a tab to go to it, or at the edge of the map to move the map along.
 - Choose what happens to the names of the other folders when you open one: Hidden, Full or Cut, with the button Folder name. Cut keeps the beginning and the last word of a long name.
 - A clearer top bar: what you can press is grey, and settings show their value between two buttons.
 - Select several folders on the map with Ctrl or Shift and click, then drag one of them to move them all.
@@ -67,7 +71,7 @@ Do you like Foldimo? A star at the top of this page helps others find it, and yo
 - A new All tab shows the folders and all files in one list, so you can see and select different types together.
 - With a background on, folders and names have no boxes around them any more. The art fades softly around them instead.
 - The file list no longer jumps back to a folder that you have just left.
-- Is there no Folder name button at the top of your 0.1.3? Then download it once more: you have an early copy.
+- Can you not drag a search result in your 0.1.3? Then download it once more: you have an early copy.
 
 **0.1.2**
 - Two pixel art backgrounds, Jungle and Castle, for light and dark mode. They stay around the edges, at every window size.
