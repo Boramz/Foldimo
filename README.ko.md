@@ -16,6 +16,7 @@
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=%EB%B3%84&labelColor=555&color=ffd257" alt="GitHub 별 수">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=%EB%B0%A9%EB%AC%B8&labelColor=555&color=156082" alt="이 페이지 방문 수">
 
+[<img src="badges/store-ko.svg" alt="Microsoft Store에서 Foldimo 받기">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
 [<img src="badges/download-ko.svg?v=0.1.3" alt="다운로드 Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web-ko.svg?v=0.1.3" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem-ko.svg?v=0.1.3" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
@@ -26,6 +27,8 @@
 </div>
 
 ## 시작하기
+
+[Microsoft Store](https://apps.microsoft.com/detail/9pnh95wcx2nk)에서 받으면 Windows 경고 없이 설치되고 자동으로 업데이트됩니다. 파일 하나로 쓰려면 다음과 같이 하세요.
 
 1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.3<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
 2. 새 프로그램이라 "Windows의 PC 보호" 창이 뜰 수 있습니다. "추가 정보"를 누른 다음 "실행"을 누르세요.

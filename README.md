@@ -16,6 +16,7 @@
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=Stars&labelColor=555&color=ffd257" alt="GitHub stars">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=Visits&labelColor=555&color=156082" alt="Visits to this page">
 
+[<img src="badges/store.svg" alt="Get Foldimo from Microsoft Store">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
 [<img src="badges/download.svg?v=0.1.3" alt="Download Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
 [<img src="badges/web.svg?v=0.1.3" alt="Open the web page">](https://boramz.github.io/Foldimo/)
 [<img src="badges/problem.svg?v=0.1.3" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
@@ -26,6 +27,8 @@
 </div>
 
 ## Start
+
+Get Foldimo from the [Microsoft Store](https://apps.microsoft.com/detail/9pnh95wcx2nk), which installs it without a Windows warning and keeps it up to date. Or use the single file:
 
 1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.3<!--/-->) and double-click it. There is nothing to install.
 2. Windows may say "Windows protected your PC", because Foldimo is new. Choose "More info", then "Run anyway".
