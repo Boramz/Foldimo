@@ -39,7 +39,7 @@ It needs 64-bit Windows 10 or 11.
 
 Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.4<!--/--> it shows:
 
-    3fddf60f8fc29fdb6ff55ec9690631fad4107a937e22ec5dc4ed88a7e7ad2dcf
+    aafbdc28c7027bd8b48ad615f82265e8668961318be6e401edff6a168f8142f9
 
 </details>
 
@@ -64,6 +64,8 @@ Do you like Foldimo? A star at the top of this page helps others find it, and yo
 ## Version log
 
 **0.1.4**
+- Click a bookmark and the map opens from its drive down to the folder. Before, the map started at the bookmark itself.
+- Bookmarks on the same drive open together on one map, and those you opened before stay open. Another drive gets its own tab.
 - All your open tabs come back when you start Foldimo again. Before, it was only the last two.
 - Drag tabs and bookmarks to put them in the order you like.
 - With two or more folders side by side, buttons beside Sort by choose how they stand: above each other, side by side, two by two, or one large and two small. Click that last one again to move the large one around.
