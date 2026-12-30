@@ -8,19 +8,19 @@
 
 **English** | [한국어](README.ko.md)
 
-[<img src="badges/version.svg?v=0.1.3" alt="Version 0.1.3">](#version-log)
-<img src="badges/windows.svg?v=0.1.3" alt="For Windows 10 and 11">
-<img src="badges/size.svg?v=0.1.3" alt="File size">
-[<img src="badges/license.svg?v=0.1.3" alt="License: free for individuals">](LICENSE.txt)
+[<img src="badges/version.svg?v=0.1.4" alt="Version 0.1.4">](#version-log)
+<img src="badges/windows.svg?v=0.1.4" alt="For Windows 10 and 11">
+<img src="badges/size.svg?v=0.1.4" alt="File size">
+[<img src="badges/license.svg?v=0.1.4" alt="License: free for individuals">](LICENSE.txt)
 
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=Stars&labelColor=555&color=ffd257" alt="GitHub stars">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=Visits&labelColor=555&color=156082" alt="Visits to this page">
 
-[<img src="badges/store.svg" alt="Get Foldimo from Microsoft Store">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
-[<img src="badges/download.svg?v=0.1.3" alt="Download Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
-[<img src="badges/web.svg?v=0.1.3" alt="Open the web page">](https://boramz.github.io/Foldimo/)
-[<img src="badges/problem.svg?v=0.1.3" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
-[<img src="badges/coffee.svg?v=0.1.3" alt="Buy me a coffee">](https://buymeacoffee.com/Boramz)
+[<img src="badges/store.svg?v=0.1.4" alt="Get Foldimo from Microsoft Store">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
+[<img src="badges/download.svg?v=0.1.4" alt="Download Foldimo.exe 0.1.4">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web.svg?v=0.1.4" alt="Open the web page">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem.svg?v=0.1.4" alt="Report a problem or share an idea">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/coffee.svg?v=0.1.4" alt="Buy me a coffee">](https://buymeacoffee.com/Boramz)
 
 ![Foldimo with a folder map on the left and the files of one folder on the right](images/foldimo.png)
 
@@ -30,23 +30,23 @@
 
 Get Foldimo from the [Microsoft Store](https://apps.microsoft.com/detail/9pnh95wcx2nk), which installs it without a Windows warning and keeps it up to date. Or use the single file:
 
-1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.3<!--/-->) and double-click it. There is nothing to install.
+1. Download [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe) (<!--v-->0.1.4<!--/-->) and double-click it. There is nothing to install.
 2. Windows may say "Windows protected your PC", because Foldimo is new. Choose "More info", then "Run anyway".
 
 It needs 64-bit Windows 10 or 11.
 
 <details><summary>Check that your download was not altered</summary>
 
-Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.3<!--/--> it shows:
+Open PowerShell in the folder with the file and run `Get-FileHash Foldimo.exe`. For version <!--v-->0.1.4<!--/--> it shows:
 
-    541b5a88244190a710092abc64ca77585871b2ba94c7bb824dbde78321f5d380
+    3fddf60f8fc29fdb6ff55ec9690631fad4107a937e22ec5dc4ed88a7e7ad2dcf
 
 </details>
 
 ## What it does
 
 - **Folder map:** open a folder and its subfolders branch out beside it.
-- **Up to four folders** side by side, with Alt and click. Drag files between them, or onto the map.
+- **Up to four folders** side by side, with Alt and click. Choose how they stand, resize and swap them, and drag files between them or onto the map.
 - **Several folders at once:** select them on the map with Ctrl or Shift, and drag them to their new place.
 - **Files in tabs by type,** or all in one list, bookmarks and undo.
 - **Search by name,** and drag what you find to where it belongs.
@@ -63,6 +63,14 @@ Do you like Foldimo? A star at the top of this page helps others find it, and yo
 
 ## Version log
 
+**0.1.4**
+- All your open tabs come back when you start Foldimo again. Before, it was only the last two.
+- Drag tabs and bookmarks to put them in the order you like.
+- With two or more folders side by side, buttons beside Sort by choose how they stand: above each other, side by side, two by two, or one large and two small. Click that last one again to move the large one around.
+- Drag the gap between folders to resize them, and drag the number of one onto another to swap the two. Foldimo remembers the layout.
+- Every file shows the sign of its type, in all tabs.
+- In a narrow list the file name gets the room: first the time goes, then the size, then the date.
+
 **0.1.3**
 - Use search results directly: drag one onto the map, a file list or a bookmark to move or copy it there, or out to another program to copy it. The search window steps aside while you drag.
 - Right-click a search result, or use Ctrl+C, Ctrl+X, F2 and Delete on it.
@@ -74,7 +82,6 @@ Do you like Foldimo? A star at the top of this page helps others find it, and yo
 - A new All tab shows the folders and all files in one list, so you can see and select different types together.
 - With a background on, folders and names have no boxes around them any more. The art fades softly around them instead.
 - The file list no longer jumps back to a folder that you have just left.
-- Can you not drag a search result in your 0.1.3? Then download it once more: you have an early copy.
 
 **0.1.2**
 - Two pixel art backgrounds, Jungle and Castle, for light and dark mode. They stay around the edges, at every window size.

@@ -8,19 +8,19 @@
 
 [English](README.md) | **한국어**
 
-[<img src="badges/version-ko.svg?v=0.1.3" alt="버전 0.1.3">](#버전-기록)
-<img src="badges/windows.svg?v=0.1.3" alt="Windows 10, 11용">
-<img src="badges/size-ko.svg?v=0.1.3" alt="파일 크기">
-[<img src="badges/license-ko.svg?v=0.1.3" alt="라이선스: 개인 무료">](LICENSE.txt)
+[<img src="badges/version-ko.svg?v=0.1.4" alt="버전 0.1.4">](#버전-기록)
+<img src="badges/windows.svg?v=0.1.4" alt="Windows 10, 11용">
+<img src="badges/size-ko.svg?v=0.1.4" alt="파일 크기">
+[<img src="badges/license-ko.svg?v=0.1.4" alt="라이선스: 개인 무료">](LICENSE.txt)
 
 [<img src="https://img.shields.io/github/stars/Boramz/Foldimo?style=for-the-badge&label=%EB%B3%84&labelColor=555&color=ffd257" alt="GitHub 별 수">](https://github.com/Boramz/Foldimo/stargazers)
 <img src="https://hits.sh/github.com/Boramz/Foldimo.svg?style=for-the-badge&label=%EB%B0%A9%EB%AC%B8&labelColor=555&color=156082" alt="이 페이지 방문 수">
 
-[<img src="badges/store-ko.svg" alt="Microsoft Store에서 Foldimo 받기">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
-[<img src="badges/download-ko.svg?v=0.1.3" alt="다운로드 Foldimo.exe 0.1.3">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
-[<img src="badges/web-ko.svg?v=0.1.3" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
-[<img src="badges/problem-ko.svg?v=0.1.3" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
-[<img src="badges/coffee-ko.svg?v=0.1.3" alt="커피 한 잔 후원하기">](https://buymeacoffee.com/Boramz)
+[<img src="badges/store-ko.svg?v=0.1.4" alt="Microsoft Store에서 Foldimo 받기">](https://apps.microsoft.com/detail/9pnh95wcx2nk)
+[<img src="badges/download-ko.svg?v=0.1.4" alt="다운로드 Foldimo.exe 0.1.4">](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)
+[<img src="badges/web-ko.svg?v=0.1.4" alt="웹페이지 열기">](https://boramz.github.io/Foldimo/)
+[<img src="badges/problem-ko.svg?v=0.1.4" alt="문제나 의견 알려 주기">](https://github.com/Boramz/Foldimo/issues)
+[<img src="badges/coffee-ko.svg?v=0.1.4" alt="커피 한 잔 후원하기">](https://buymeacoffee.com/Boramz)
 
 ![왼쪽에는 폴더 지도, 오른쪽에는 한 폴더의 파일이 보이는 Foldimo](images/foldimo.png)
 
@@ -30,23 +30,23 @@
 
 [Microsoft Store](https://apps.microsoft.com/detail/9pnh95wcx2nk)에서 받으면 Windows 경고 없이 설치되고 자동으로 업데이트됩니다. 파일 하나로 쓰려면 다음과 같이 하세요.
 
-1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.3<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
+1. [Foldimo.exe](https://github.com/Boramz/Foldimo/raw/main/Foldimo.exe)(<!--v-->0.1.4<!--/-->)를 내려받아 두 번 클릭하세요. 설치할 필요가 없습니다.
 2. 새 프로그램이라 "Windows의 PC 보호" 창이 뜰 수 있습니다. "추가 정보"를 누른 다음 "실행"을 누르세요.
 
 64비트 Windows 10 또는 11이 필요합니다. 프로그램 화면은 아직 영어입니다.
 
 <details><summary>내려받은 파일이 원본인지 확인하기</summary>
 
-파일이 있는 폴더에서 PowerShell을 열고 `Get-FileHash Foldimo.exe`를 실행하세요. <!--v-->0.1.3<!--/--> 버전은 다음과 같이 나옵니다.
+파일이 있는 폴더에서 PowerShell을 열고 `Get-FileHash Foldimo.exe`를 실행하세요. <!--v-->0.1.4<!--/--> 버전은 다음과 같이 나옵니다.
 
-    541b5a88244190a710092abc64ca77585871b2ba94c7bb824dbde78321f5d380
+    3fddf60f8fc29fdb6ff55ec9690631fad4107a937e22ec5dc4ed88a7e7ad2dcf
 
 </details>
 
 ## 할 수 있는 일
 
 - **폴더 지도:** 폴더를 열면 하위 폴더가 옆으로 뻗어 나갑니다.
-- **폴더 네 개까지** Alt 클릭으로 나란히 볼 수 있습니다. 파일을 서로 끌어 옮기거나 지도 위로 끌어다 놓으세요.
+- **폴더 네 개까지** Alt 클릭으로 나란히 볼 수 있습니다. 배열과 크기, 자리를 바꿀 수 있고, 파일을 서로 끌어 옮기거나 지도 위로 끌어다 놓을 수 있습니다.
 - **폴더 여러 개를 한 번에:** 지도에서 Ctrl이나 Shift로 선택해 원하는 곳으로 끌어다 놓으세요.
 - **종류별 파일 탭**과 전체를 보는 All 탭, 북마크, 실행 취소가 있습니다.
 - **이름으로 검색**하고, 찾은 파일을 원하는 곳으로 바로 끌어다 놓으세요.
@@ -63,6 +63,14 @@ Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시
 
 ## 버전 기록
 
+**0.1.4**
+- 열어 둔 탭이 모두 다음에 켤 때 다시 열립니다. 전에는 마지막 두 개만 열렸습니다.
+- 탭과 북마크를 끌어서 원하는 순서로 놓을 수 있습니다.
+- 폴더를 두 개 이상 나란히 열면 Sort by 옆에 배열 버튼이 나옵니다. 위아래, 좌우, 2×2, 또는 큰 칸 하나와 작은 칸 둘 중에서 고르세요. 마지막 버튼을 다시 누르면 큰 칸의 자리가 바뀝니다.
+- 폴더 사이의 틈을 끌면 크기가 바뀌고, 폴더 번호를 다른 폴더로 끌면 서로 자리를 바꿉니다. 배열은 다음에도 그대로입니다.
+- 모든 탭에서 파일마다 종류 아이콘이 보입니다.
+- 목록이 좁아지면 시간, 크기, 날짜 순으로 숨겨서 파일 이름이 더 잘 보입니다.
+
 **0.1.3**
 - 검색 결과를 바로 쓸 수 있습니다. 결과를 지도, 파일 목록, 북마크로 끌어다 놓으면 옮기거나 복사할지 묻고, 다른 프로그램으로 끌면 복사됩니다. 끄는 동안 검색창은 잠시 사라집니다.
 - 검색 결과를 오른쪽 클릭하거나 Ctrl+C, Ctrl+X, F2, Delete 키를 쓸 수 있습니다.
@@ -74,7 +82,6 @@ Foldimo가 마음에 드셨나요? 이 페이지 위쪽의 Star를 눌러 주시
 - 전체를 보는 All 탭을 추가했습니다. 폴더와 모든 파일이 한 목록에 나와서, 종류가 다른 파일도 함께 보고 선택할 수 있습니다.
 - 배경을 켰을 때 폴더와 이름 주위에 생기던 상자를 없앴습니다. 대신 그 주위의 그림이 부드럽게 옅어집니다.
 - 방금 떠난 폴더로 파일 목록이 되돌아가는 문제를 고쳤습니다.
-- 0.1.3인데 검색 결과가 끌리지 않으면 초기 파일이니 한 번 더 내려받아 주세요.
 
 **0.1.2**
 - 픽셀 아트 배경 두 가지(정글, 성)를 추가했습니다. 라이트·다크 모드 모두 되고, 창 크기와 상관없이 가장자리에만 보입니다.
